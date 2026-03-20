@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inazuma Sushi – Ciudad Guzmán</title>
+
+  <!-- Favicon: logo Inazuma -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230d0d0d'/%3E%3Ctext y='.9em' font-size='80' x='10' fill='%23f0b429'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     NAVBAR
+════════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <i class="bolt">⚡</i>INAZUMA
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#especialidades">Especialidades</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#resenas">Reseñas</a></li>
+    <li>
+      <a href="https://drive.google.com/file/d/1v2pCq2ye5UWDeo66xyBvRX1_jkBeFvKz/view"
+         target="_blank" rel="noopener" class="nav-cta">Ver Menú</a>
+    </li>
+  </ul>
+
+  <button class="burger" id="burgerBtn" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#especialidades" class="mob-link">Especialidades</a>
+  <a href="#nosotros"       class="mob-link">Nosotros</a>
+  <a href="#resenas"        class="mob-link">Reseñas</a>
+  <a href="https://drive.google.com/file/d/1v2pCq2ye5UWDeo66xyBvRX1_jkBeFvKz/view"
+     target="_blank" rel="noopener">🍱 Ver Menú</a>
+  <a href="tel:+523336537789">📞 Llamar</a>
+</div>
+
+
+<!-- ══════════════════════════════════
+     HERO
+════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-deco"></div>
+
+  <div class="hero-content">
+    <span class="hero-tag">Ciudad Guzmán · Jalisco</span>
+
+    <h1 class="hero-title">
+      Inazuma<br>
+      <span class="gold">Sushi</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Auténtico sabor japonés con el equilibrio perfecto<br>
+      entre tradición y creatividad
+    </p>
+
+    <p class="hero-desc">
+      Rollos cuidadosamente preparados, ingredientes frescos y una experiencia
+      pensada para disfrutarse desde el primer bocado.
+    </p>
+
+    <div class="hero-btns">
+      <a href="tel:+523336537789" class="btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.56 3.38a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.88-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        Llamar ahora
+      </a>
+      <a href="https://drive.google.com/file/d/1v2pCq2ye5UWDeo66xyBvRX1_jkBeFvKz/view"
+         target="_blank" rel="noopener" class="btn-ghost">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/>
+          <line x1="16" y1="17" x2="8" y2="17"/>
+          <polyline points="10 9 9 9 8 9"/>
+        </svg>
+        Ver Menú
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">Descubrir</div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     ESPECIALIDADES
+════════════════════════════════════ -->
+<section id="especialidades">
+  <div class="esp-header reveal">
+    <p class="eyebrow">Lo que nos distingue</p>
+    <h2 class="section-title">Nuestras <span class="gold">especialidades</span></h2>
+  </div>
+
+  <div class="esp-grid">
+
+    <!-- Rollos de autor -->
+    <div class="esp-card" style="animation-delay:.08s">
+      <span class="esp-num">01</span>
+      <span class="esp-icon">⚡</span>
+      <h3>Rollos de autor</h3>
+      <div class="esp-line"></div>
+      <p>Cada rollo está diseñado para ofrecer una combinación equilibrada de sabores y texturas. Desde opciones clásicas hasta creaciones únicas que distinguen la casa.</p>
+    </div>
+
+    <!-- Cocina al momento -->
+    <div class="esp-card" style="animation-delay:.2s">
+      <span class="esp-num">02</span>
+      <span class="esp-icon">🥢</span>
+      <h3>Cocina japonesa al momento</h3>
+      <div class="esp-line"></div>
+      <p>Preparamos cada platillo al instante, cuidando cada detalle para mantener frescura, sabor y presentación en cada orden.</p>
+    </div>
+
+    <!-- Experiencia completa -->
+    <div class="esp-card" style="animation-delay:.34s">
+      <span class="esp-num">03</span>
+      <span class="esp-icon">🍱</span>
+      <h3>Experiencia completa</h3>
+      <div class="esp-line"></div>
+      <p>No solo vienes a comer sushi, vienes a disfrutar un ambiente agradable, servicio rápido y una experiencia pensada para compartir.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     GALERÍA
+════════════════════════════════════ -->
+<section id="galeria">
+  <div class="gallery-header reveal">
+    <p class="eyebrow">Nuestro trabajo</p>
+    <h2 class="section-title">Cada detalle <span class="gold">importa</span></h2>
+  </div>
+
+  <div class="gallery-grid">
+
+    <!-- Card grande (span 2 rows) — foto sushi del usuario -->
+    <div class="g-card" style="animation-delay:.05s">
+      <img
+        class="g-img"
+        src="img/sushi-roll.jpg"
+        alt="Rollo de sushi Inazuma"
+        onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#2a1500,#1a0d00)'; this.parentElement.innerHTML += '<div style=\'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;\'>🍣</div>'"
+      />
+      <div class="g-overlay"></div>
+    </div>
+
+    <!-- Card 2 — fachada del restaurante -->
+    <div class="g-card" style="animation-delay:.15s">
+      <img
+        class="g-img"
+        src="img/restaurante.jpg"
+        alt="Fachada Inazuma"
+        onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#1a1000,#2a2000)'; this.parentElement.innerHTML += '<div style=\'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:4rem;\'>🏮</div>'"
+      />
+      <div class="g-overlay"></div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="g-card" style="animation-delay:.25s">
+      <img
+        class="g-img"
+        src="https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=600&q=80"
+        alt="Sushi fresco"
+      />
+      <div class="g-overlay"></div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="g-card" style="animation-delay:.2s">
+      <img
+        class="g-img"
+        src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=600&q=80"
+        alt="Experiencia sushi"
+      />
+      <div class="g-overlay"></div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="g-card" style="animation-delay:.3s">
+      <img
+        class="g-img"
+        src="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?w=600&q=80"
+        alt="Ingredientes frescos"
+      />
+      <div class="g-overlay"></div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     NOSOTROS
+════════════════════════════════════ -->
+<section id="nosotros">
+  <!-- Imagen fachada -->
+  <div class="nos-img">
+    <img
+      src="img/restaurante.jpg"
+      alt="Inazuma Sushi – Restaurante"
+      onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#1a0d00,#2a1a00)'"
+    />
+  </div>
+
+  <div class="nos-text">
+    <p class="eyebrow">Sobre nosotros</p>
+    <h2 class="section-title">Más que sushi,<br>una <span class="gold">experiencia</span></h2>
+
+    <p>
+      En Inazuma Sushi Cd. Guzmán buscamos ofrecer más que comida japonesa: brindamos
+      una experiencia. Nos enfocamos en utilizar ingredientes frescos, preparar cada
+      platillo al momento y ofrecer un servicio ágil y amable.
+    </p>
+    <p>
+      Sabemos que cada cliente busca algo diferente, por eso contamos con una amplia
+      variedad de opciones que se adaptan a todos los gustos, desde quienes prefieren
+      lo clásico hasta quienes quieren probar algo nuevo.
+    </p>
+
+    <div class="nos-stats">
+      <div class="nos-stat">
+        <span>100%</span>
+        <p>Fresco al momento</p>
+      </div>
+      <div class="vdivider"></div>
+      <div class="nos-stat">
+        <span>⚡</span>
+        <p>Servicio rápido</p>
+      </div>
+      <div class="vdivider"></div>
+      <div class="nos-stat">
+        <span>★ 5</span>
+        <p>Experiencia única</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     MENÚ CTA
+════════════════════════════════════ -->
+<section id="menu-cta">
+  <span class="menu-icon">🍱</span>
+  <h2 class="section-title reveal">Conoce nuestro <span class="gold">menú completo</span></h2>
+  <p class="sub reveal">
+    Explora nuestra variedad de rollos, platillos y bebidas. Siempre hay algo nuevo
+    por descubrir en Inazuma.
+  </p>
+  <a href="https://drive.google.com/file/d/1v2pCq2ye5UWDeo66xyBvRX1_jkBeFvKz/view"
+     target="_blank" rel="noopener" class="btn-primary">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <polyline points="14 2 14 8 20 8"/>
+    </svg>
+    Ver Menú completo
+  </a>
+</section>
+
+
+<!-- ══════════════════════════════════
+     RESEÑAS
+════════════════════════════════════ -->
+<section id="resenas">
+  <div class="resenas-header reveal">
+    <p class="eyebrow">Clientes satisfechos</p>
+    <h2 class="section-title">Lo que dicen <span class="gold">de nosotros</span></h2>
+  </div>
+
+  <div class="resenas-grid">
+
+    <div class="resena-card" style="animation-delay:.08s">
+      <div class="resena-q">"</div>
+      <div class="stars">★★★★★</div>
+      <p class="resena-text">
+        Una experiencia diferente y divertida. El lugar tiene un concepto único
+        y los platillos cumplen con sabor y presentación.
+      </p>
+      <span class="resena-tag">Cliente frecuente</span>
+    </div>
+
+    <div class="resena-card" style="animation-delay:.2s">
+      <div class="resena-q">"</div>
+      <div class="stars">★★★★★</div>
+      <p class="resena-text">
+        Gran variedad en el menú. Siempre hay algo nuevo por probar y el servicio
+        es atento al momento de explicar los platillos.
+      </p>
+      <span class="resena-tag">Cliente reciente</span>
+    </div>
+
+    <div class="resena-card" style="animation-delay:.34s">
+      <div class="resena-q">"</div>
+      <div class="stars">★★★★★</div>
+      <p class="resena-text">
+        Servicio rápido, comida rica y atención muy amable. Un lugar ideal
+        para disfrutar sin esperar demasiado.
+      </p>
+      <span class="resena-tag">Cliente satisfecho</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     CTA BAND
+════════════════════════════════════ -->
+<section id="cta">
+  <h2 class="cta-title">Haz tu pedido hoy</h2>
+  <p class="cta-sub">
+    Disfruta sushi fresco, preparado al momento y listo para compartir.
+    Llámanos ahora y haz tu pedido o visítanos y vive la experiencia completa.
+  </p>
+  <div class="cta-btns">
+    <a href="tel:+523336537789" class="btn-dark">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.56 3.38a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.88-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Llamar ahora
+    </a>
+    <a href="https://maps.google.com/?q=C.+Federico+del+Toro+305+Cd+Guzmán+Centro,+Jalisco"
+       target="_blank" rel="noopener" class="btn-outline-dark">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      Cómo llegar
+    </a>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     FOOTER
+════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <div class="footer-brand-name"><i class="bolt">⚡</i>INAZUMA</div>
+      <p>Auténtico sushi japonés en Ciudad Guzmán. Ingredientes frescos, sabor inigualable y una experiencia pensada para compartir.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/Inazuma-sushi-Ciudad-Guzm%C3%A1n-111460777414358/"
+           target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+          f
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li>
+          <i class="ico">📍</i>
+          C. Federico del Toro 305, Cd Guzmán Centro, Jalisco
+        </li>
+        <li>
+          <i class="ico">📞</i>
+          <a href="tel:+523336537789">+52 333 653 7789</a>
+        </li>
+        <li>
+          <i class="ico">📘</i>
+          <a href="https://www.facebook.com/Inazuma-sushi-Ciudad-Guzm%C3%A1n-111460777414358/"
+             target="_blank" rel="noopener">Facebook</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Horario</h4>
+      <ul>
+        <li>
+          <i class="ico">🕒</i>
+          <span>Mié – Lun: 1:00 pm – 11:00 pm</span>
+        </li>
+        <li>
+          <i class="ico">🔴</i>
+          <span>Martes: Cerrado</span>
+        </li>
+        <li>
+          <i class="ico">🍱</i>
+          <a href="https://drive.google.com/file/d/1v2pCq2ye5UWDeo66xyBvRX1_jkBeFvKz/view"
+             target="_blank" rel="noopener">Ver Menú</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Inazuma Sushi</span> · Ciudad Guzmán, Jalisco</p>
+    <p style="color:rgba(184,178,168,.12); font-size:.62rem;">Diseño con ♥</p>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
